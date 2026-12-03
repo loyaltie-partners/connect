@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "loyaltie",
+  "version": "1.0.0",
+  "description": "Shop everyday products from independent brands (coffee and tea, pantry, snacks, drinks, skin and body care, home care, pet food) in one cart. Includes the Loyaltie MCP server and the Loyaltie shopper skill. No account or API key needed; the person reviews and pays on loyaltie.com.",
+  "author": {
+    "name": "Loyaltie",
+    "email": "partners@loyaltie.com",
+    "url": "https://loyaltie.com"
+  },
+  "homepage": "https://loyaltie.com/connect",
+  "repository": "https://github.com/loyaltie-partners/connect",
+  "keywords": ["shopping", "commerce", "ecommerce", "independent brands", "marketplace", "mcp", "ucp", "cart"]
+}
